@@ -20,3 +20,20 @@ button {
 button:hover {
   background: #4338ca;
 }
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f4f6f9;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  opacity: 0.9;
+}

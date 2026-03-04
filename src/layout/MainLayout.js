@@ -1,21 +1,18 @@
-import { Outlet, Link } from 'react-router-dom';
-import { useContext } from 'react';
-import { CartContext } from '../features/cart/cart.context';
-import '../styles/layout.css';
+import { Outlet, Link } from "react-router-dom";
+import { useContext } from "react";
+import { CartContext } from "../features/cart/cart.context";
+import "../styles/layout.css";
+import Navbar from "../pages/Navbar";
 
 const MainLayout = () => {
   const { cartItems } = useContext(CartContext);
 
   return (
     <div>
-      <nav className='navbar'>
-        <div className='logo'>WorkSphere Shop</div>
-        <div>
-          <Link to='/'>Dashboard</Link>
-          <Link to='/cart'>Cart ({cartItems.length})</Link>
-        </div>
+      <nav className="navbar">
+        <Navbar />
       </nav>
-      <div className='container'>
+      <div className="container">
         <Outlet />
       </div>
     </div>

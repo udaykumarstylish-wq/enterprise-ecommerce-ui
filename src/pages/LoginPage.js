@@ -9,12 +9,10 @@ const LoginPage = () => {
   const { login } = useContext(AuthContext);
   const navigate = useNavigate();
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    login('demo-token');
-    navigate('/');
-  };
-
+const handleSubmit = (e) => {
+  e.preventDefault();
+  login(email, password);
+};
   return (
     <div className='login-container'>
       <form onSubmit={handleSubmit} className='login-form'>
@@ -22,7 +20,7 @@ const LoginPage = () => {
         <input value={email} onChange={e => setEmail(e.target.value)} placeholder='Email' />
         <input type='password' value={password} onChange={e => setPassword(e.target.value)} placeholder='Password' />
         <button type='submit'>Login</button>
-      </form>
+      </form>   
     </div>
   );
 };

@@ -1,0 +1,47 @@
+.logout {
+background-color: #ff0000;
+    font-size: 17px;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    position: absolute;
+    top: 50px;
+    right: 50px;
+}
+.dashboard-title {
+    position: absolute;
+    top: 30px;
+    padding-left: 60px;
+    right: 400px;
+}
+.cart-count {
+    top: 40px;
+    background-color: #7d0efc;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 12px;
+    position: absolute;
+    right: 300px;
+}
+.navbar {
+  background: #1e293b;
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links span,
+.nav-links a {
+  margin-left: 20px;
+  color: white;
+  font-weight: 500;
+}
+
+.logout-btn {
+  background: red;
+  color: white;
+}
